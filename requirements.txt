@@ -1,0 +1,4 @@
+pymupdf>=1.26
+anthropic>=0.40
+flask>=3.0
+gunicorn>=21.0
